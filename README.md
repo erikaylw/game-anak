@@ -24,9 +24,10 @@ Ketuk "Ketuk untuk mulai", lalu pilih permainan. Tombol rumah 🏠 untuk kembali
 ### Usia 4
 
 5. **Memori** — Balik kartu, cari 3 pasang gambar yang sama.
-6. **Huruf** — Lihat gambar (Apel, Bebek, Cicak, Domba, Elang), lalu ketuk huruf pertamanya (A–E).
+6. **Huruf** — Lihat gambar (Apel sampai Ikan, A–I), lalu ketuk huruf pertamanya. Setiap ronde ada 3 huruf besar.
 7. **Ukuran** — Pilih mana yang besar atau mana yang kecil.
 8. **Cari** — Cari gambar yang berbeda di antara yang sama.
+9. **Puzzle** — Geser 4 potongan gambar ke tempatnya (termasuk foto Najeela).
 
 Tidak ada skor yang gagal, tidak ada timer, dan tidak ada iklan. Cocok untuk sentuhan jari kecil. Kalau pilihan belum tepat, suaranya hanya bilang pelan "Coba lagi, sayang."
 
