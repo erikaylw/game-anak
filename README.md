@@ -22,4 +22,4 @@ Tidak ada skor yang gagal, tidak ada timer, dan tidak ada iklan. Cocok untuk sen
 ## Isi repo
 
 - `index.html` — seluruh game (CSS dan JavaScript di satu file)
-- `audio/` — klip MP3 pendek untuk nama hewan, pujian, angka, dan sapaan "Main yuk!"
+- `audio/` — klip MP3 pendek untuk nama hewan, pujian, angka, dan sapaan "Main yuk!" (diisi otomatis dari `audio-b64/` oleh GitHub Actions)
