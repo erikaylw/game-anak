@@ -14,6 +14,11 @@ jobs:
       - name: Decode MP3 clips
         run: |
           set -euo pipefail
+          count=$(ls audio-b64/*.b64 2>/dev/null | wc -l)
+          if [ "$count" -lt 20 ]; then
+            echo "Waiting for all clips ($count/20)"
+            exit 0
+          fi
           mkdir -p audio
           for f in audio-b64/*.b64; do
             name=$(basename "$f" .b64)
